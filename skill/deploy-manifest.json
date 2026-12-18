@@ -2,14 +2,6 @@
   "keep": 3,
   "deployments": [
     {
-      "source": "c132399",
-      "files": [
-        "index-DmFjxjOE.js",
-        "index-4mBCEW36.css",
-        "worker-Dwwk5JR8.js"
-      ]
-    },
-    {
       "source": "6927bf5",
       "files": [
         "index-4mBCEW36.css",
@@ -23,6 +15,14 @@
         "index-4mBCEW36.css",
         "index-BAnrVHGB.js",
         "worker-nnXRKRmU.js"
+      ]
+    },
+    {
+      "source": "c4adc7d",
+      "files": [
+        "index-4mBCEW36.css",
+        "index-BdVugU2i.js",
+        "worker-BKHZMdWU.js"
       ]
     }
   ]
