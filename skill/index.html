@@ -15,7 +15,7 @@
     <script>
     /* uma-site loader: CDN (jsDelivr, SRI-pinned) with same-origin fallback; runs the entry module exactly once. */
     (function(){
-    var C={"cdn":"","local":"/skill/assets/","js":"index-BAnrVHGB.js","jsSri":"sha384-0rNDVNDcY6H0R9ytiGbEov16UwvfVe0T+Uh14eEbl5kfUQ+64MpMcGlWWJcBlbo5","css":"index-4mBCEW36.css","cssSri":"sha384-F4t3FzXsPbH0A+HZPIkKbJOqqCqb6Z0dKQKqgYDLiy/GpGPBNOidqPD6RWsYT0k5"},d=document,ran=false,started=0,fails=0,originStarted=false,ctrls=[];
+    var C={"cdn":"https://cdn.jsdelivr.net/gh/cthwsbg-blip/cthwsbg-blip.github.io@a9099ce6ad9048bcc695a859e0c15c00eb193072/skill/assets/","local":"/skill/assets/","js":"index-BAnrVHGB.js","jsSri":"sha384-0rNDVNDcY6H0R9ytiGbEov16UwvfVe0T+Uh14eEbl5kfUQ+64MpMcGlWWJcBlbo5","css":"index-4mBCEW36.css","cssSri":"sha384-F4t3FzXsPbH0A+HZPIkKbJOqqCqb6Z0dKQKqgYDLiy/GpGPBNOidqPD6RWsYT0k5"},d=document,ran=false,started=0,fails=0,originStarted=false,ctrls=[];
     function booted(){return !d.getElementById('uma-boot')}
     function say(m,s,err){var b=d.getElementById('uma-boot');if(!b)return;d.getElementById('uma-boot-msg').textContent=m;d.getElementById('uma-boot-sub').textContent=s||'';
       if(err&&!b.querySelector('button')){b.className='ub-err';var k=d.createElement('button');k.type='button';k.textContent='刷新页面';k.onclick=function(){location.reload()};b.firstChild.appendChild(k)}}
